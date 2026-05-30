@@ -1,3 +1,3 @@
-# D1-Larper_Dotfiles
+# D1-Larper Dotfiles
 
-D1-Larper dotfiles for a linux larper
+I larped so hard when ricing my shyt that now i must share the larp
