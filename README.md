@@ -11,3 +11,6 @@ I larped so hard when ricing my shyt that now i must share the larp
 
 *Bibata Modern Classic* cursors by Kaiz - https://store.kde.org/p/1914825
 
+### Other
+*Wallpapers* - https://github.com/orangci/walls-catppuccin-mocha
+
